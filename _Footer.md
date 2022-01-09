@@ -1,13 +1,13 @@
 ***
 
 **Agents**: </p>
-<img src=https://i.imgur.com/YFoeDHj.png alt="james" width=466 height=561>
-<img src=https://i.imgur.com/SLFX7NR.png alt="Jessie" width=373 height=701>
-<img src=https://i.imgur.com/PkgtshJ.png alt="Jessie" width=476 height=549>
+<img src=https://i.imgur.com/YFoeDHj.png alt="james" width=233 height=280>
+<img src=https://i.imgur.com/SLFX7NR.png alt="Jessie" width=186 height=350>
+<img src=https://i.imgur.com/PkgtshJ.png alt="Jessie" width=238 height=274>
 
 ***
 
-**Pokemons**:</p>
+**Pokemons** (sorted by value):</p>
 <img src=https://i.imgur.com/Mu1UNs3.png alt="Squirtle-5" width=58 height=70>
 <img src=https://i.imgur.com/BgmXwOd.png alt="Bulbasaur-6" width=58 height=70>
 <img src=https://i.imgur.com/kr7ubE9.png alt="Jigglypuff-7" width=58 height=70>
