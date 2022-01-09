@@ -25,3 +25,8 @@
 **Photos**:</p>
 ![](https://i.imgur.com/cGM3GpR.png)
 ![](https://i.imgur.com/X2XaLBG.jpg)
+
+***
+
+**Short Clip**:</p>
+![](https://s10.gifyu.com/images/Pokemon.gif)
